@@ -2,7 +2,7 @@ We appreciate your willingness to make the documentation more accessible and hel
 
 - Step 1: Make sure you read this [Vue Community Translation Guidelines](https://github.com/vuejs-translations/guidelines)
 - Step 2: Fork this repo [docs-bn](https://github.com/vuejs-translations/docs-bn)
-- Step 3: Here is the Translation Process vuejs-translations/docs-bn/issues/1 Choose 3/5 uncheck pages & comment on the issue to let others know.
+- Step 3: Here is the Translation Process vuejs-translations/docs-bn/issues/1 Choose 1/2 uncheck pages & comment on the issue to let others know.
 - Step 4: Create a branch (ex: branch name = selected page name) for each page and translate
 - Step 5: After completing the translation create a pull request to the main repo ```branch(branch example: api/general.md)```. Pull request pattern: ```docs: guide/extras/ways-of-using-vue.md translation```
 - Step 6: Repeat this process
